@@ -1,0 +1,8 @@
+**# Overview**
+The team plans to build a student management system. It will be designed to help students keep track of their studies and even help them plan, to be able to set up dates for when they want to finish certain work compared to when it is done. This program will help students organize their studies and see a neat view of when and what class has assignments, quizzes, and tests due, and final days to do those assignments. This will be organizable by the students by weekly views and monthly views. 
+
+**# Requirements**
+This program will require the integration of multiple different languages to help update and keep the program running properly. The different languages include C#, HTML, SQL, and CSS. This program needs to be able to update and delete completed assignments and help remind the user that an assignment is nearing its due date if they have not completed it yet. If the assignment is finished and turned on, the user should be able to remove the due date of the assignment, so they do not get confused that it has not been finished yet. This requires a lot of updates in the program and different integration between the different languages.
+
+**# Possible Problems**
+The integration of multiple languages may cause problems and lots of errors. We will have to find a way to make them work together without each language conflicting with each other. There is always the problem of an error happening during the updates and an assignment that is due getting deleted or notifications not going off. This will take a lot of testing to see if any issues will pop up but if finished properly I believe that this program will be beneficial for many students.
